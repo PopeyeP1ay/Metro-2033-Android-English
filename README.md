@@ -2,7 +2,7 @@
   <img src="assets/Metro%202033%20Redux%20ICO%20by%20NC831.png" alt="Metro 2033" width="450" />
 </p>
 
-# Metro 2033 Android — English Edition
+# Metro 2033 Android — English V4
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
 ![Architecture](https://img.shields.io/badge/Architecture-ARM64-blue)
@@ -19,9 +19,9 @@ The POPEYEPLAY edition focuses on English localization and an accessible Android
 
 See the [Releases page](https://github.com/PopeyeP1ay/Metro-2033-Android-English/releases) for available APK builds.
 
-**Tested build:** `Metro2033-English-V3.apk` (~176 MB).
+**APK:** `Metro2033-English-V4.apk`.
 
-**V4 update:** `Metro2033-English-V4.apk` is the next build. Installation, gameplay and release availability for V4 have not yet been confirmed. Check Releases for published builds.
+Check Releases for availability. V4 is an experimental update; device testing of this revision is not yet documented.
 
 Original PC game files are **not included**. A legally owned, compatible copy of the original Metro 2033 is required. Redistribution of the modified third-party APK is subject to the original developers' permission and applicable licenses.
 
@@ -34,7 +34,7 @@ Original PC game files are **not included**. A legally owned, compatible copy of
 - Original ARM64 recompiled engine and DXVK Vulkan renderer preserved.
 - Touchscreen gameplay and configurable graphics settings inherited from Metro Mobile.
 
-## Tested performance (V3)
+## Performance reference
 
 | Item | Result |
 | --- | --- |
@@ -46,7 +46,7 @@ Original PC game files are **not included**. A legally owned, compatible copy of
 | Observed performance | Approximately 20–30 FPS, as reported during device testing |
 | Full campaign | Not yet verified |
 
-Performance depends on the device, graphics settings, game location and temperature. This is not a guaranteed FPS target or a compatibility claim for all Android devices.
+These results are from an earlier test of the port, not a separate V4 benchmark. Performance depends on the device, graphics settings, game location and temperature. This is not a guaranteed FPS target or a compatibility claim for all Android devices.
 
 ## Snapdragon / Adreno devices — recommended for performance
 
@@ -74,7 +74,7 @@ The minimum Android version, other devices, offline functionality and other PC e
 1. Obtain the original PC game files from your own legally owned installation.
 2. Create a folder called `Metro2033` in your Android internal shared storage.
 3. Copy the game files into that folder, keeping the original file names and directory structure.
-4. Install an available APK build from an authorized source. Android may require permission to install apps from that source.
+4. Install the V4 APK from an authorized source. Android may require permission to install apps from that source.
 5. Open Metro 2033 and use the launcher to select the game folder. Grant the requested folder access.
 6. Open Settings and choose the system Vulkan driver, minimum graphics quality and a low resolution for your first test.
 7. Set voice and text language to English if necessary.
@@ -124,17 +124,9 @@ Increase the settings gradually if the game is stable. Turnip is designed for co
 - **Installation conflict:** This modification uses a different signing certificate from upstream. Android may reject an in-place update. Back up saves and settings before considering removal of another build.
 - **Unexpected behavior:** Record the device model, Android version, GPU, graphics settings, game edition, reproduction steps and relevant logs. Remove private information before sharing logs.
 
-## V3 build verification
+## Build and security notes
 
-The V3 APK was rebuilt and signed locally. Build verification confirmed that 12 native libraries/startup assets were byte-identical to the original APK. The installed APK was pulled back from the test phone and verified against the signed build. The checksum below applies only to the tested V3 build, not V4.
-
-SHA-256 of the tested V3 APK:
-
-```text
-7b4142782254233ab957d41853b4eb82031993bb18169e37b1556c8ee4fac7f0
-```
-
-A valid APK signature and matching hash identify the tested build; they do not independently establish that the third-party software is safe. Background network behavior and security have not been audited. Avoid entering payment information or personal credentials in untrusted builds.
+V4 is an unofficial modification of the original Android port. Verify the APK source before installing. Background network behavior and security have not been audited. Avoid entering payment information or personal credentials in untrusted builds.
 
 ## Credits and disclaimer
 
