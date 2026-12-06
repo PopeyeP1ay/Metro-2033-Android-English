@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/metro-icon.webp" alt="Metro 2033 English V3 app icon" width="96" />
+</p>
+
 # Metro 2033 Android — English V3
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
