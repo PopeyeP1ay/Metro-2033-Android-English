@@ -2,7 +2,7 @@
   <img src="assets/Metro%202033%20Redux%20ICO%20by%20NC831.png" alt="Metro 2033" width="450" />
 </p>
 
-# Metro 2033 Android — English V3
+# Metro 2033 Android — English Edition
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
 ![Architecture](https://img.shields.io/badge/Architecture-ARM64-blue)
@@ -11,13 +11,17 @@
 
 An unofficial English-language modification of the **Metro Mobile** Android port of the original **Metro 2033 (2010)**.
 
-The POPEYEPLAY modification focuses on English localization, launcher artwork, application branding and a simplified main menu. The original Android engine and rendering libraries were preserved; this is not a new engine or an independently developed port.
+The POPEYEPLAY edition focuses on English localization and an accessible Android gameplay experience. The original Android engine and rendering libraries are preserved; this is an unofficial modification of the upstream port.
+
+**YouTube:** [PopeyeP1ay](https://www.youtube.com/@popeyep1ay)
 
 ## Download
 
 See the [Releases page](https://github.com/PopeyeP1ay/Metro-2033-Android-English/releases) for available APK builds.
 
-Expected V3 filename: `Metro2033-English-V3.apk` (~176 MB).
+**Tested build:** `Metro2033-English-V3.apk` (~176 MB).
+
+**V4 update:** `Metro2033-English-V4.apk` is the next build. Installation, gameplay and release availability for V4 have not yet been confirmed. Check Releases for published builds.
 
 Original PC game files are **not included**. A legally owned, compatible copy of the original Metro 2033 is required. Redistribution of the modified third-party APK is subject to the original developers' permission and applicable licenses.
 
@@ -25,13 +29,12 @@ Original PC game files are **not included**. A legally owned, compatible copy of
 
 - English launcher text and main menu artwork.
 - Corrected application name: Metro 2033.
-- Replacement application icon.
-- Simplified main menu without the Telegram, website and donation buttons.
+- English-friendly launcher interface.
 - English voice and text language defaults.
 - Original ARM64 recompiled engine and DXVK Vulkan renderer preserved.
 - Touchscreen gameplay and configurable graphics settings inherited from Metro Mobile.
 
-## Tested performance
+## Tested performance (V3)
 
 | Item | Result |
 | --- | --- |
@@ -71,7 +74,7 @@ The minimum Android version, other devices, offline functionality and other PC e
 1. Obtain the original PC game files from your own legally owned installation.
 2. Create a folder called `Metro2033` in your Android internal shared storage.
 3. Copy the game files into that folder, keeping the original file names and directory structure.
-4. Install the V3 APK from an authorized source. Android may require permission to install apps from that source.
+4. Install an available APK build from an authorized source. Android may require permission to install apps from that source.
 5. Open Metro 2033 and use the launcher to select the game folder. Grant the requested folder access.
 6. Open Settings and choose the system Vulkan driver, minimum graphics quality and a low resolution for your first test.
 7. Set voice and text language to English if necessary.
@@ -123,7 +126,7 @@ Increase the settings gradually if the game is stable. Turnip is designed for co
 
 ## V3 build verification
 
-The V3 APK was rebuilt and signed locally. The build log verified all 12 replacement WebP textures in the packaged APK and confirmed that 12 native libraries/startup assets were byte-identical to the original APK. The installed APK was pulled back from the test phone and verified against the signed build.
+The V3 APK was rebuilt and signed locally. Build verification confirmed that 12 native libraries/startup assets were byte-identical to the original APK. The installed APK was pulled back from the test phone and verified against the signed build. The checksum below applies only to the tested V3 build, not V4.
 
 SHA-256 of the tested V3 APK:
 
@@ -138,9 +141,9 @@ A valid APK signature and matching hash identify the tested build; they do not i
 - **4A Games:** Original Metro 2033 game and engine.
 - **Metro Mobile team:** Original Android port, recompiled runtime, launcher and touch-control implementation. Upstream project: https://metro-mobile.ru/
 - **DXVK contributors:** Graphics translation technology.
-- **POPEYEPLAY:** English localization, graphical menu updates, icon integration, launcher simplification, rebuilding and device testing.
+- **POPEYEPLAY:** English localization, launcher adaptation, rebuilding and device testing. [YouTube channel](https://www.youtube.com/@popeyep1ay).
 
-The replacement icon was supplied as artwork credited in its original filename to NC831 and contains Redux branding; it does not indicate support for Redux game files.
+Cover artwork credit: NC831 (as identified in the supplied artwork filename). Redux branding in the artwork does not indicate support for Redux game files.
 
 This project is unofficial and is not affiliated with or endorsed by the original game developers or publishers. All original software, artwork, trademarks and game assets belong to their respective rights holders. No ownership of the third-party engine or port is claimed. No license to redistribute upstream binaries or artwork is granted by this README.
 
