@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
 ![Architecture](https://img.shields.io/badge/Architecture-ARM64-blue)
 ![Graphics](https://img.shields.io/badge/Graphics-Vulkan-red)
-![Status](https://img.shields.io/badge/Status-Experimental-orange)
+![Status](https://img.shields.io/badge/Status-Working-brightgreen)
 
 An unofficial English-language modification of the **Metro Mobile** Android port of the original **Metro 2033 (2010)**.
 
@@ -21,7 +21,7 @@ See the [Releases page](https://github.com/PopeyeP1ay/Metro-2033-Android-English
 
 **APK:** `Metro2033-English-V4.apk`.
 
-Check Releases for availability. V4 is an experimental update; device testing of this revision is not yet documented.
+**V4 status:** Successfully tested on the developer's Android device and confirmed working. Check Releases for availability.
 
 Original PC game files are **not included**. A legally owned, compatible copy of the original Metro 2033 is required. Redistribution of the modified third-party APK is subject to the original developers' permission and applicable licenses.
 
@@ -34,7 +34,7 @@ Original PC game files are **not included**. A legally owned, compatible copy of
 - Original ARM64 recompiled engine and DXVK Vulkan renderer preserved.
 - Touchscreen gameplay and configurable graphics settings inherited from Metro Mobile.
 
-## Performance reference
+## Device testing and performance
 
 | Item | Result |
 | --- | --- |
@@ -46,7 +46,7 @@ Original PC game files are **not included**. A legally owned, compatible copy of
 | Observed performance | Approximately 20–30 FPS, as reported during device testing |
 | Full campaign | Not yet verified |
 
-These results are from an earlier test of the port, not a separate V4 benchmark. Performance depends on the device, graphics settings, game location and temperature. This is not a guaranteed FPS target or a compatibility claim for all Android devices.
+V4 is confirmed working by POPEYEPLAY. The reported 20–30 FPS figure is from earlier gameplay testing on the same device; a separate V4 FPS measurement has not been provided. Performance depends on the device, graphics settings, game location and temperature. This is not a guaranteed FPS target or a compatibility claim for all Android devices.
 
 ## Snapdragon / Adreno devices — recommended for performance
 
@@ -139,4 +139,4 @@ Cover artwork credit: NC831 (as identified in the supplied artwork filename). Re
 
 This project is unofficial and is not affiliated with or endorsed by the original game developers or publishers. All original software, artwork, trademarks and game assets belong to their respective rights holders. No ownership of the third-party engine or port is claimed. No license to redistribute upstream binaries or artwork is granted by this README.
 
-**Experimental build:** actual gameplay was reached on the tested device, but complete campaign playability, long-term stability, offline behavior and broader hardware compatibility remain unverified.
+**Working build:** V4 is confirmed working on the tested Android device. Complete campaign playability, long-term stability, offline behavior and broader hardware compatibility remain unverified.
