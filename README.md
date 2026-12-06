@@ -45,6 +45,17 @@ Original PC game files are **not included**. A legally owned, compatible copy of
 
 Performance depends on the device, graphics settings, game location and temperature. This is not a guaranteed FPS target or a compatibility claim for all Android devices.
 
+## Snapdragon / Adreno devices — recommended for performance
+
+Modern, higher-end Qualcomm Snapdragon devices with Adreno GPUs are expected to offer better performance than the tested Mali-G52 MC2 device, thanks to their generally stronger CPU and GPU hardware. Compatible Adreno devices may also benefit from the optional Mesa Turnip Vulkan driver, where supported by the launcher and GPU.
+
+- **Recommended starting point:** Snapdragon 8-series devices with compatible Adreno GPUs.
+- Start with the system Vulkan driver, then test a compatible Turnip driver if available.
+- Begin at low graphics settings and increase resolution and quality gradually.
+- Older or entry-level Snapdragon devices are not necessarily faster than Mali devices.
+
+**Testing status:** Snapdragon performance has not yet been verified by POPEYEPLAY on this build. Higher FPS is expected on suitable hardware, but no specific frame rate or universal compatibility is guaranteed. The confirmed gameplay result remains approximately 20–30 FPS on the HONOR X6c (Mali-G52 MC2).
+
 ## Requirements
 
 - Android device with ARM64 (arm64-v8a) support.
