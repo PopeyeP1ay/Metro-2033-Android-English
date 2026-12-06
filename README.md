@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/metro-icon.webp" alt="Metro 2033 English V3 app icon" width="96" />
+  <img src="assets/Metro%202033%20Redux%20ICO%20by%20NC831.png" alt="Metro 2033" width="450" />
 </p>
 
 # Metro 2033 Android — English V3
